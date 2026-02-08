@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Clinton Companies and Holdings</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{margin:0;font-family:Arial;background:#f4f6f9;}
+header{background:#0f5c3a;color:white;padding:20px;text-align:center;}
+nav{background:#083d28;padding:10px;text-align:center;}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold;}
+section{padding:20px;}
+.card{background:white;padding:20px;margin:15px 0;border-radius:6px;}
+footer{background:#0f5c3a;color:white;text-align:center;padding:15px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Clinton Companies and Holdings</h1>
+<p>Agriculture & Stock Investment Enterprise</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="login.html">Staff Login</a>
+<a href="investor.html">Investor Portal</a>
+</nav>
+
+<section>
+<div class="card">
+<h2>Company Profile</h2>
+<p><b>Owner:</b> Samuel Joseph Oluchukwu</p>
+<p><b>Location:</b> Delta State, Nigeria</p>
+<p><b>Industry:</b> Agriculture & Stock Buying / Investment</p>
+<p><b>Investors:</b> 130</p>
+<p><b>Shareholders:</b> 35</p>
+<p><b>Annual Income:</b> ₦300,000,000</p>
+<p><b>Company Worth:</b> ₦2,000,000,000</p>
+</div>
+
+<div class="card">
+<h2>Our Operations</h2>
+<ul>
+<li>Agricultural production</li>
+<li>Agro-trading</li>
+<li>Stock buying</li>
+<li>Investment management</li>
+<li>Asset growth leading</li>
+<li>Capital development</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Vision</h2>
+<p>To become a leading African enterprise in agriculture and investment.</p>
+</div>
+
+<div class="card">
+<h2>Mission</h2>
+<p>To create sustainable wealth through innovation, integrity and strategic investment.</p>
+</div>
+</section>
+
+<footer>
+<p>© Clinton Companies and Holdings</p>
+</footer>
+
+</body>
+</html>

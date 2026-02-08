@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login | Clinton Companies</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{margin:0;font-family:Arial;background:#f4f6f9;display:flex;justify-content:center;align-items:center;height:100vh;}
+.box{background:white;padding:25px;border-radius:8px;width:100%;max-width:350px;text-align:center;}
+input,button{width:100%;padding:12px;margin:10px 0;}
+button{background:#0f5c3a;color:white;border:none;border-radius:5px;}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h2>Staff & CEO Login</h2>
+<input id="id" placeholder="Staff ID / Admin ID">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<p id="msg" style="color:red;"></p>
+</div>
+
+<script>
+function login(){
+ const id=document.getElementById("id").value;
+ const pass=document.getElementById("pass").value;
+
+ if(id==="staff001" && pass==="clinton123"){
+   location.href="staff.html";
+ }
+ else if(id==="ceo001" && pass==="ceo@clinton"){
+   location.href="admin.html";
+ }
+ else{
+   document.getElementById("msg").innerText="Invalid login";
+ }
+}
+</script>
+</body>
+</html>
